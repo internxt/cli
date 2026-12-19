@@ -79,7 +79,7 @@
     "@types/range-parser": "^1.2.7",
     "@vitest/coverage-istanbul": "^5.1.1",
     "@vitest/spy": "^5.1.0",
-    "eslint": "^10.16.0",
+    "eslint": "^10.17.0",
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
     "oclif": "^6.0.18",
