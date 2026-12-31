@@ -84,7 +84,7 @@
     "lint-staged": "^17.7.0",
     "oclif": "^6.0.18",
     "prettier": "^3.10.1",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.7",
     "sql.js": "^1.17.0",
     "ts-node": "^10.9.2",
     "typescript": "^6.0.3",
